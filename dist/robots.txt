@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /teams/dashboard/
+Disallow: /team/dashboard/
+Disallow: /teams/matches/
+
+Sitemap: https://apk.vilcri.com/sitemap.xml
